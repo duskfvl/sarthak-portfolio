@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Portfolio | Sarthak</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="theme-default">
+  <div class="page-shell">
+    <header class="hero-panel">
+      <nav class="nav-bar">
+        <div class="brand" data-editable data-edit-key="brand">Sarthak</div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">Hire Me</a>
+      </nav>
+
+      <div class="toolbar-container collapsed">
+        <button class="btn btn-secondary toolbar-handle" type="button" aria-label="Toggle editor toolbar">
+          Tools
+        </button>
+        <div class="editor-toolbar">
+          <button class="btn btn-secondary btn-edit" type="button">Edit Content</button>
+          <button class="btn btn-primary btn-save hidden" type="button">Save Changes</button>
+          <button class="btn btn-secondary btn-export" type="button">Export PDF</button>
+          <label class="theme-label" for="theme-select">Theme</label>
+          <select id="theme-select" class="theme-select" aria-label="Select portfolio theme">
+            <option value="default">Premium Default</option>
+            <option value="midnight">Midnight</option>
+            <option value="sunrise">Sunrise</option>
+            <option value="mint">Mint</option>
+          </select>
+          <button class="btn btn-secondary btn-collapse" type="button">Hide</button>
+          <p class="editor-hint">Click any highlighted text while editing. Press Esc to cancel.</p>
+        </div>
+      </div>
+
+      <section class="hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow" data-editable data-edit-key="eyebrow">Student Developer | AI Builder | Problem Solver</span>
+          <h1 data-editable data-edit-key="heroHeading">Building AI-Powered Applications with Python</h1>
+          <p data-editable data-edit-key="heroText">Exploring real-world solutions through Generative AI, prompt engineering, and practical software development.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">Explore Projects</a>
+            <a class="btn btn-secondary" href="#about">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="stat-card">
+            <p class="stat-value">3</p>
+            <p class="stat-label">AI Applications Built</p>
+          </div>
+          <div class="feature-list">
+            <div>
+              <h3>Generative AI</h3>
+              <p>Building with Gemini API and prompt engineering for real-world impact.</p>
+            </div>
+            <div>
+              <h3>Problem Solving</h3>
+              <p>From finance to travel planning—practical applications that solve real problems.</p>
+            </div>
+            <div>
+              <h3>Full Stack</h3>
+              <p>Python development, APIs, databases, and deployment on real systems.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section intro" id="about">
+        <div class="section-grid">
+          <div>
+            <span class="section-label" data-editable data-edit-key="aboutLabel">About Me</span>
+            <h2 data-editable data-edit-key="aboutHeading">Building real applications with Python and AI.</h2>
+            <p data-editable data-edit-key="aboutText">I'm a student developer passionate about solving real problems through code and AI. I build practical applications using Python and Generative AI APIs—from personal finance management to travel planning. Curious about how things work, committed to continuous learning, and excited about the intersection of AI and application development.</p>
+          </div>
+          <div class="info-cards">
+            <article class="info-card">
+              <h3 data-editable data-edit-key="infoCard1Title">Generative AI</h3>
+              <p data-editable data-edit-key="infoCard1Text">Building with Gemini API, prompt engineering, and LLM integration for real-world applications.</p>
+            </article>
+            <article class="info-card">
+              <h3 data-editable data-edit-key="infoCard2Title">Problem Solving</h3>
+              <p data-editable data-edit-key="infoCard2Text">From concept to deployment—designing and shipping functional applications that deliver value.</p>
+            </article>
+            <article class="info-card">
+              <h3 data-editable data-edit-key="infoCard3Title">Technical Depth</h3>
+              <p data-editable data-edit-key="infoCard3Text">Python, OOP, data structures, API integration, and command-line application development.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section showcase" id="work">
+        <span class="section-label" data-editable data-edit-key="workLabel">Featured Projects</span>
+        <h2 data-editable data-edit-key="workHeading">Real applications. Real impact.</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-visual one"></div>
+            <div class="project-copy">
+              <h3>Personal Finance Manager</h3>
+              <p>AI-powered expense tracking with intelligent savings recommendations via Gemini API. Multi-category tracking, budget goals, and conversational financial advice.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual two"></div>
+            <div class="project-copy">
+              <h3>Smart Travel Architect</h3>
+              <p>AI itinerary generator with context awareness and real-time refinement. Advanced prompt engineering for personalized day-by-day travel plans with budget optimization.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual three"></div>
+            <div class="project-copy">
+              <h3>Canteen Inventory System</h3>
+              <p>Full-stack Python application for restaurant operations. CRUD functionality, real-time inventory tracking, sales logging, and robust error handling.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-head">
+          <span class="section-label">Skills</span>
+          <h2>Technologies and expertise.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Programming Languages</h3>
+            <p>Python · Java · R · Object-Oriented Programming · Data Structures · Algorithm Design</p>
+          </article>
+          <article class="service-card">
+            <h3>Generative AI</h3>
+            <p>Gemini API · Prompt Engineering · LLMs · Conversational AI · API Integration</p>
+          </article>
+          <article class="service-card">
+            <h3>Development Tools</h3>
+            <p>VS Code · Streamlit · Git · Command-line Applications · Real-world App Development</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="testimonial-shell">
+          <span class="section-label">Learning Journey</span>
+          <h2>From Python fundamentals to AI applications.</h2>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <p>Started with Python fundamentals and object-oriented programming, then rapidly advanced to building real applications with Streamlit and API integration.</p>
+              <strong>— Phase 1-2: Foundations</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>Now focused on Generative AI development using Gemini API and prompt engineering. Each project represents a meaningful step in practical application development.</p>
+              <strong>— Phase 3-4: AI Integration</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-panel">
+          <span class="section-label" data-editable data-edit-key="contactLabel">Let's Connect</span>
+          <h2 data-editable data-edit-key="contactHeading">Open to opportunities and collaboration.</h2>
+          <p data-editable data-edit-key="contactText">Interested in discussing AI development, internships, hackathons, or technical projects? I'd love to connect and explore what we can build together.</p>
+          <a class="btn btn-primary" href="mailto:sarthak@example.com">Get in Touch</a>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
